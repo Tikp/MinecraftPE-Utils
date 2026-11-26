@@ -20,6 +20,11 @@ No, The only apps you need are:
 # Should I edit the code?
 I can't force you not to, if you have any ideas for implementations, let me know!
 
+# Important:
+You have to refresh the game in order to update your global
+packs when using the "hacks"
+
+
 # How often are updates?
 Updates can happen whenever, at the time of writing, 
 I have finished 0.1 (Beta0). (11/11/26)
